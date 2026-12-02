@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+.env.production
+logs/
+*.log
+dist/
+build/
+.DS_Store
+coverage/
+.nyc_output/
+__pycache__/
+*.py[cod]
+*.pem
+me.bat
+pri.bat

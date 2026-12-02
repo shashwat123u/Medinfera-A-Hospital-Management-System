@@ -1,0 +1,23 @@
+{
+  "modelVersion": "kaggle-2016-logistic-v2",
+  "trainingRows": 84071,
+  "evaluationRows": 26451,
+  "excludedNegativeLeadRows": 5,
+  "evaluationNoShowRate": 0.18456769120260103,
+  "averagePrecision": 0.289921487703256,
+  "brierScore": 0.14001377736855156,
+  "trainingPeriod": {
+    "from": "2016-04-29",
+    "to": "2016-05-31"
+  },
+  "evaluationPeriod": {
+    "from": "2016-06-01",
+    "to": "2016-06-08"
+  },
+  "features": [
+    "lead_time_bucket (0, 1-7, 8-30, 31-90, 91-179 days)",
+    "appointment_weekday",
+    "prior_appointments",
+    "prior_no_show_rate"
+  ]
+}

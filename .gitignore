@@ -1,0 +1,41 @@
+# Dependencies & builds
+node_modules/
+dist/
+build/
+
+# Environment & secrets (NEVER push these)
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Large datasets & uploads (keep local only)
+Bone_Fra/train/
+Bone_Fra/test/
+Bone_Fra/val/
+Bone_Fra/uploads/
+Bone_Fra/static/uploads/
+*.csv
+# Ignore duplicate nested Bone_Fra copy & all dataset/upload folders
+Bone_Fra/Bone_Fra/
+**/train/
+**/test/
+**/val/
+**/uploads/
+**/static/uploads/
+
+# Ignore large model weights (>50 MB) — remove this line only if using Git LFS
+*.h5
